@@ -59,10 +59,8 @@ Holder of a technical degree in Business Administration and Software Engineering
 
 | Project | Description | Stack |
 |---|---|---|
-| [HuskyNext](https://github.com/Leandro-74/HuskyNext) | Control for the Husky Sled keyboard on Linux, built by reverse engineering the official Windows program | Python, CLI |
-| [HuskyNext-Rust](https://github.com/Leandro-74/HuskyNext-Rust) | Rewrite of the project in Rust with an Iced interface and new features | Rust, iced |
-| [MelobudsNext](https://github.com/Leandro-74/MelobudsNext) | Control and monitoring of the Melobuds Pro earbuds from a computer (Windows and Linux), built by reverse engineering the official Android app | Python, TUI, BLE |
-| [MelobudsNext-Rust](https://github.com/Leandro-74/MelobudsNext-Rust) | Rewritten from scratch in Rust with a graphical interface, fixing bugs from the original | Rust, iced |
+| [HuskyNext](https://github.com/Leandro-74/HuskyNext-Rust) | Control for the Husky Sled keyboard on Linux, built by reverse engineering the official Windows program | Rust, iced |
+| [MelobudsNext](https://github.com/Leandro-74/MelobudsNext-Rust) | Control and monitoring of the Melobuds Pro earbuds from a computer (Windows and Linux), built by reverse engineering the official Android app | Rust, iced |
 | [EasyDrop](https://github.com/Leandro-74/EasyDrop) | Proximity file sharing via NFC or Bluetooth | Kotlin, BLE, NFC, Wifi Direct |
 | [o1s-kernel-custom](https://github.com/Leandro-74/o1s-kernel-custom) | Custom kernel for LineageOS, implementing BakaSU and optimizations | C |
 | [AuctionReport](https://github.com/Leandro-74/AuctionReport) | Builds Excel reports for auctioned municipal assets. | Python, Excel, SQLite |
