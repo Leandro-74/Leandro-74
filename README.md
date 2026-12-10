@@ -66,6 +66,7 @@ Holder of a technical degree in Business Administration and Software Engineering
 | [Agreemly](https://github.com/Leandro-74/Agreemly) | Offline TUI that splits, classifies and catalogs scanned payment blocks from Brazilian public agreements. | Python, SQLite, Excel |
 | [OpenAjazz](https://github.com/Leandro-74/OpenAjazz) | Open-source Linux backend and CLI for configuring AJAZZ mice, starting with the AJ179 V2 Max. | Rust, iced |
 | [OpenBlaze](https://github.com/Leandro-74/OpenBlaze) | Open-source desktop tools for Zeblaze and FitCloudPro smartwatches, written in Rust. | Rust, iced |
+| [o1s-mainline](https://github.com/Leandro-74/o1s-mainline) | Mainline Linux port for the Samsung Galaxy S21 (SM-G991B, codename o1s), running Arch Linux ARM natively on UFS. | C, Shell |
 | [o1s-kernel-custom](https://github.com/Leandro-74/o1s-kernel-custom) | Custom kernel for LineageOS, implementing BakaSU and optimizations | C |
 | [archlab](https://github.com/Leandro-74/archlab) | POSIX script to install Arch Linux in a chroot | Shell, ADB |
 | [DownTube](https://github.com/Leandro-74/DownTube) | yt-dlp wrapper with a CLI for downloading music, videos, and playlists | Python, yt-dlp |
