@@ -68,7 +68,7 @@ Holder of a technical degree in Business Administration and Software Engineering
 | [OpenBlaze](https://github.com/Leandro-74/OpenBlaze) | Open-source desktop tools for Zeblaze and FitCloudPro smartwatches, written in Rust. | Rust, iced |
 | [o1s-mainline](https://github.com/Leandro-74/o1s-mainline) | Mainline Linux port for the Samsung Galaxy S21 (SM-G991B, codename o1s), running Arch Linux ARM natively on UFS. | C, Shell |
 | [o1s-kernel-custom](https://github.com/Leandro-74/o1s-kernel-custom) | Custom kernel for LineageOS, implementing BakaSU and optimizations | C |
-| [DownTube](https://github.com/Leandro-74/DownTube) | yt-dlp wrapper with a CLI for downloading music, videos, and playlists | Python, yt-dlp |
+| [DownTube](https://github.com/Leandro-74/DownTube) | yt-dlp wrapper with a CLI for downloading music, videos, and playlists | Rust, yt-dlp |
 | [Classes](https://github.com/Leandro-74/Classes) | Activities and projects from the Software Engineering course | Java |
 
 ## Contacts
