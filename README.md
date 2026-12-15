@@ -64,6 +64,7 @@ Holder of a technical degree in Business Administration and Software Engineering
 | [QuicklyDrop](https://github.com/Leandro-74/QuicklyDrop) | Proximity file sharing via NFC + Wifi-Direct | Kotlin, NFC, Wifi Direct |
 | [AuctionReport](https://github.com/Leandro-74/AuctionReport) | Builds Excel reports for auctioned municipal assets. | Python, Excel, SQLite |
 | [Agreemly](https://github.com/Leandro-74/Agreemly) | Offline TUI that splits, classifies and catalogs scanned payment blocks from Brazilian public agreements. | Python, SQLite, Excel |
+| [StepBrother](https://github.com/Leandro-74/StepBrother) | Open-source Rust toolkit for discovering, controlling and scanning network scanners. | Rust |
 | [OpenAjazz](https://github.com/Leandro-74/OpenAjazz) | Open-source Linux backend and CLI for configuring AJAZZ mice, starting with the AJ179 V2 Max. | Rust, iced |
 | [OpenBlaze](https://github.com/Leandro-74/OpenBlaze) | Open-source desktop tools for Zeblaze and FitCloudPro smartwatches, written in Rust. | Rust, iced |
 | [o1s-mainline](https://github.com/Leandro-74/o1s-mainline) | Mainline Linux port for the Samsung Galaxy S21 (SM-G991B, codename o1s), running Arch Linux ARM natively on UFS. | C, Shell |
