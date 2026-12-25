@@ -67,6 +67,7 @@ Holder of a technical degree in Business Administration and Software Engineering
 | [StepBrother](https://github.com/Leandro-74/StepBrother) | Open-source Rust toolkit for discovering, controlling and scanning network scanners. | Rust |
 | [OpenAjazz](https://github.com/Leandro-74/OpenAjazz) | Open-source Linux backend and CLI for configuring AJAZZ mice, starting with the AJ179 V2 Max. | Rust, iced |
 | [OpenBlaze](https://github.com/Leandro-74/OpenBlaze) | Open-source desktop tools for Zeblaze and FitCloudPro smartwatches, written in Rust. | Rust, iced |
+| [CoreView](https://github.com/Leandro-74/CoreView) | Lightweight self-hosted monitoring for servers, notebooks, and phones. | Go, SQLite, Kotlin, HTML/CSS |
 | [o1s-mainline](https://github.com/Leandro-74/o1s-mainline) | Mainline Linux port for the Samsung Galaxy S21 (SM-G991B, codename o1s), running Arch Linux ARM natively on UFS. | C, Shell |
 | [o1s-kernel-custom](https://github.com/Leandro-74/o1s-kernel-custom) | Custom kernel for LineageOS, implementing BakaSU and optimizations | C |
 | [DownTube](https://github.com/Leandro-74/DownTube) | yt-dlp wrapper with a CLI for downloading music, videos, and playlists | Rust, yt-dlp |
