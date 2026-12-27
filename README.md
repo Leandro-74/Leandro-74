@@ -44,7 +44,7 @@ Holder of a technical degree in Business Administration and Software Engineering
 
 ## Education
 
-- **Bachelor's Degree in Software Engineering** · UDESC (CEAVI) · *2026 – ongoing (2nd semester)*
+- **Bachelor's Degree in Software Engineering** · UDESC (CEAVI) · *2026 – ongoing (3nd semester)*
 - **Technical Degree in Business Administration (integrated with high school)** · IFC – Ibirama · *2023 – 2025*
 
 ## Skills
